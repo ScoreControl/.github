@@ -9,8 +9,8 @@ Semantic version control, visual & musical diffs, 3-way merging, and AI-assisted
 [![Live App](https://img.shields.io/badge/Live_App-scorecontrol.vercel.app-1a365d?style=flat-square)](https://scorecontrol.vercel.app)
 [![Documentation](https://img.shields.io/badge/Docs-Read_the_Guide-2b6cb0?style=flat-square)](https://scorecontrol.vercel.app/docs)
 [![MuseScore 4](https://img.shields.io/badge/MuseScore_Studio-4.x_Plugin-1a7f37?style=flat-square)](https://github.com/ScoreControl/musescore-plugin)
-[![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://github.com/ScoreControl/scorecontrol-website)
-[![Python](https://img.shields.io/badge/Score_Engine-Python_3.12-3776ab?style=flat-square&logo=python&logoColor=white)](https://github.com/ScoreControl/musicdiff)
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Score_Engine-Python_3.12-3776ab?style=flat-square&logo=python&logoColor=white)
 
 [Website](https://scorecontrol.vercel.app) •
 [Docs](https://scorecontrol.vercel.app/docs) •
@@ -33,9 +33,9 @@ Standard version control treats sheet music as opaque binary archives (`.mscz`) 
 
 | Repository | Stack | What It Does |
 | --- | --- | --- |
-| **[`scorecontrol-website`](https://github.com/ScoreControl/scorecontrol-website)** | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase, Prisma 7, OSMD, Python (Vercel Functions) | User-facing web app, REST API, sheet music viewer & Web Audio playback, pull requests & interactive conflict resolution, Claude AI commit/conflict helpers, and serverless score engine endpoints. |
+| **`scorecontrol-website`** *(Private)* | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Supabase, Prisma 7, OSMD, Python (Vercel Functions) | User-facing web app, REST API, sheet music viewer & Web Audio playback, pull requests & interactive conflict resolution, Claude AI commit/conflict helpers, and serverless score engine endpoints. |
 | **[`musescore-plugin`](https://github.com/ScoreControl/musescore-plugin)** | QML / Qt Quick (MuseScore Studio 4.x) | Native plugin panel inside MuseScore Studio 4 for signing in, browsing projects and branches, committing (`.musicxml` + `.mscx`), pulling versions, viewing history, and managing pull requests without leaving the editor. |
-| **[`musicdiff`](https://github.com/ScoreControl/musicdiff)** | Python 3.12, `music21`, `converter21`, NumPy | Extended musical diff & 3-way merge library supporting notation diffs, `.mscz`/`.mscx` audio/soundfont/metadata diffs, and measure-level 3-way score merging with structured conflict detection and per-conflict resolution. |
+| **`musicdiff`** *(Private)* | Python 3.12, `music21`, `converter21`, NumPy | Extended musical diff & 3-way merge library supporting notation diffs, `.mscz`/`.mscx` audio/soundfont/metadata diffs, and measure-level 3-way score merging with structured conflict detection and per-conflict resolution. |
 
 ---
 
